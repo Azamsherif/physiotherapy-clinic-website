@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="احجز موعدك الآن في عيادة العلاج الطبيعي - نموذج حجز سريع وسهل">
+    <title>عيادة العلاج الطبيعي - احجز موعد</title>
+    
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>عيادة العلاج الطبيعي</span>
+                    </div>
+                    <button class="menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                        <li><a href="appointment.html" class="btn-nav active">احجز موعد</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1 class="page-title">احجز موعدك الآن</h1>
+            <p class="page-subtitle">املأ النموذج وسنتواصل معك لتأكيد الموعد</p>
+        </div>
+    </section>
+
+    <!-- Appointment Form Section -->
+    <section class="appointment-section section-padding">
+        <div class="container">
+            <div class="appointment-wrapper">
+                <div class="appointment-info">
+                    <h2>لماذا تحجز معنا؟</h2>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>أخصائيون معتمدون</h4>
+                            <p>فريق طبي متخصص وذو خبرة عالية</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>مواعيد مرنة</h4>
+                            <p>نوفر مواعيد تناسب جدولك الزمني</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>أحدث التقنيات</h4>
+                            <p>معدات طبية متطورة لأفضل النتائج</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>رعاية شخصية</h4>
+                            <p>خطة علاجية مخصصة لكل مريض</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-options">
+                        <h3>أو تواصل معنا مباشرة:</h3>
+                        <a href="tel:+201007240656" class="contact-btn">
+                            <i class="fas fa-phone"></i>
+                            <span>اتصل بنا</span>
+                        </a>
+                        <a href="https://wa.me/201007240656" class="contact-btn whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>واتساب</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="appointment-form-container">
+                    <form class="appointment-form" id="appointmentForm">
+                        <div class="form-group">
+                            <label for="fullName">
+                                <i class="fas fa-user"></i>
+                                الاسم الكامل <span class="required">*</span>
+                            </label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="أدخل اسمك الكامل">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">
+                                    <i class="fas fa-phone"></i>
+                                    رقم الجوال <span class="required">*</span>
+                                </label>
+                                <input type="tel" id="phone" name="phone" required placeholder="05xxxxxxxx">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">
+                                    <i class="fas fa-envelope"></i>
+                                    البريد الإلكتروني
+                                </label>
+                                <input type="email" id="email" name="email" placeholder="example@email.com">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="appointmentDate">
+                                    <i class="fas fa-calendar"></i>
+                                    تاريخ الموعد المفضل <span class="required">*</span>
+                                </label>
+                                <input type="date" id="appointmentDate" name="appointmentDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="appointmentTime">
+                                    <i class="fas fa-clock"></i>
+                                    الوقت المفضل <span class="required">*</span>
+                                </label>
+                                <select id="appointmentTime" name="appointmentTime" required>
+                                    <option value="">اختر الوقت</option>
+                                    <option value="09:00">9:00 صباحاً</option>
+                                    <option value="10:00">10:00 صباحاً</option>
+                                    <option value="11:00">11:00 صباحاً</option>
+                                    <option value="12:00">12:00 ظهراً</option>
+                                    <option value="13:00">1:00 ظهراً</option>
+                                    <option value="14:00">2:00 مساءً</option>
+                                    <option value="15:00">3:00 مساءً</option>
+                                    <option value="16:00">4:00 مساءً</option>
+                                    <option value="17:00">5:00 مساءً</option>
+                                    <option value="18:00">6:00 مساءً</option>
+                                    <option value="19:00">7:00 مساءً</option>
+                                    <option value="20:00">8:00 مساءً</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="serviceType">
+                                <i class="fas fa-briefcase-medical"></i>
+                                نوع الخدمة المطلوبة <span class="required">*</span>
+                            </label>
+                            <select id="serviceType" name="serviceType" required>
+                                <option value="">اختر نوع الخدمة</option>
+                                <option value="back-pain">علاج آلام الظهر والرقبة</option>
+                                <option value="sports-injury">إعادة تأهيل الإصابات الرياضية</option>
+                                <option value="disc-treatment">علاج الديسك والانزلاق الغضروفي</option>
+                                <option value="post-surgery">إعادة التأهيل بعد العمليات</option>
+                                <option value="pediatric">علاج طبيعي للأطفال</option>
+                                <option value="joint-pain">علاج آلام المفاصل</option>
+                                <option value="consultation">استشارة عامة</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="fas fa-comment-medical"></i>
+                                وصف الحالة أو ملاحظات إضافية
+                            </label>
+                            <textarea id="message" name="message" rows="5" placeholder="اكتب وصفاً مختصراً لحالتك أو أي ملاحظات ترغب في إضافتها"></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">
+                                أوافق على <a href="#">سياسة الخصوصية</a> و <a href="#">شروط الاستخدام</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i>
+                            إرسال الطلب
+                        </button>
+
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Hours -->
+    <section class="working-hours section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">أوقات العمل</h2>
+                <p class="section-subtitle">نحن هنا لخدمتك في الأوقات التالية</p>
+            </div>
+            <div class="hours-grid">
+                <div class="day-card">
+                    <div class="day-icon">
+                        <i class="fas fa-calendar-day"></i>
+                    </div>
+                    <h4>السبت - الأربعاء</h4>
+                    <p class="hours">9:00 صباحاً - 9:00 مساءً</p>
+                </div>
+                <div class="day-card">
+                    <div class="day-icon">
+                        <i class="fas fa-calendar-day"></i>
+                    </div>
+                    <h4>الخميس</h4>
+                    <p class="hours">9:00 صباحاً - 6:00 مساءً</p>
+                </div>
+                <div class="day-card closed">
+                    <div class="day-icon">
+                        <i class="fas fa-calendar-times"></i>
+                    </div>
+                    <h4>الجمعة</h4>
+                    <p class="hours">مغلق</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>عيادة العلاج الطبيعي</span>
+                    </div>
+                    <p class="footer-desc">نحن ملتزمون بتقديم أفضل خدمات العلاج الطبيعي لمساعدتك على استعادة صحتك ونشاطك.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>روابط سريعة</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>خدماتنا</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#back-pain">علاج آلام الظهر</a></li>
+                        <li><a href="services.html#sports-injury">الإصابات الرياضية</a></li>
+                        <li><a href="services.html#disc-treatment">علاج الديسك</a></li>
+                        <li><a href="services.html#post-surgery">إعادة التأهيل</a></li>
+                        <li><a href="services.html#pediatric">علاج الأطفال</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>تواصل معنا</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>شارع الجمهورية، أسيوط، مصر</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span dir="ltr">01007240656</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>mohamedsherif21101@gmail.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>السبت - الخميس: 9 صباحاً - 9 مساءً</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 عيادة العلاج الطبيعي. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/201007240656" class="whatsapp-float" target="_blank" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
